@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Our 2026</title>
+<meta name="claude:search" content="Una experiencia romántica de Año Nuevo 2027 con recap de pareja estilo Wrapped, álbum de fotos, canción y carta que se abre. Fuegos artificiales y capítulos con scroll.">
+<link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Patrick+Hand&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--vino:#641d1f;--crema:#ffe0c8;--cafe:#57251f;--beige:#f4cdb5;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:inherit;margin:0}
+body{background:var(--vino) radial-gradient(circle,#ffe0c814 0 5px,transparent 6px) 0 0/97px 131px;color:var(--cafe);font:14px/1.7 'Roboto Mono',monospace;overflow-x:hidden}
+body.cerrado{overflow:hidden}body.cerrado section+section{display:none}
+section{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;padding:56px 14px;position:relative;text-align:center}
+.pliego{width:min(100%,560px);filter:drop-shadow(0 16px 18px #0006);z-index:1;min-width:0}
+.hoja{display:flex;flex-direction:column;align-items:center;gap:18px;padding:44px 26px;background:var(--crema) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,.script{font-family:Yellowtail,cursive;font-weight:400;line-height:1.05;color:var(--vino);text-wrap:balance}
+h1{font-size:clamp(4rem,22vw,7.5rem);rotate:-4deg}h2{font-size:clamp(2.8rem,13vw,4.5rem)}
+p{max-width:30rem;white-space:pre-line}
+.mano,figcaption{font:1.3rem/1.3 'Patrick Hand',cursive}
+button,.btn{font:1.1rem 'Patrick Hand',cursive;border:0;border-radius:99px;padding:11px 24px;background:var(--vino);color:var(--crema);cursor:pointer;text-decoration:none;transition:transform .2s}
+button:hover,.btn:hover{transform:scale(1.06)}:focus-visible{outline:3px dashed #c98;outline-offset:3px}
+.estrella{width:52px;height:52px;padding:0;border-radius:50%;background:var(--crema);color:var(--vino);font-size:1.7rem;z-index:1}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.r{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.r.v{opacity:1;transform:none}
+#barra{position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0);z-index:9;pointer-events:none}
+#barra i{display:block;height:5px;background:var(--beige);transform-origin:left;transform:scaleX(0)}
+#num{position:absolute;right:10px;top:calc(env(safe-area-inset-top,0px) + 9px);font-size:.7rem;background:var(--crema);padding:1px 9px;border-radius:9px}
+.caja{width:100%;background:var(--vino);color:var(--crema);border-radius:20px;padding:10px 14px 14px}
+.caja h3{font:700 .75rem system-ui,sans-serif;margin-bottom:8px}
+.caja>div{background:var(--crema);color:var(--cafe);border-radius:12px;padding:16px 8px;overflow-wrap:anywhere}
+.cifras{display:flex;justify-content:space-around}.cifras b{display:block;font:400 3.6rem/1 Yellowtail,cursive}
+figure{background:var(--vino);color:var(--crema);padding:12px 12px 14px;width:min(100%,320px);rotate:-1.5deg;box-shadow:0 10px 18px #0004}
+figure img,.hueco{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:2px solid var(--crema)}
+.hueco{background:var(--beige);color:var(--cafe);display:grid;place-content:center;padding:14px}
+figcaption{padding-top:10px}
+.pista{display:flex;width:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.pista>div{flex:0 0 100%;display:flex;justify-content:center;padding:14px 4px;scroll-snap-align:center}
+.mandos{display:flex;gap:14px;align-items:center}.mandos i{width:11px;height:11px;border-radius:50%;background:var(--vino);opacity:.35}.mandos i.on{opacity:1}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%}
+li{background:var(--beige);padding:7px;border:1px solid #57251f55;font:1rem/1.2 'Patrick Hand',cursive;overflow-wrap:anywhere}
+li img,li .hueco{margin-bottom:6px;font-size:.8rem;padding:2px}li a{color:var(--vino);display:block}
+.marco{background:var(--vino);border-radius:16px;padding:20px 0;width:100%;display:flex;justify-content:center}
+.disco{width:min(58vw,220px);aspect-ratio:1;border-radius:50%;border:3px solid var(--crema);background:radial-gradient(circle,var(--crema) 0 4%,#a0452f 5% 20%,transparent 21%),repeating-radial-gradient(circle,#1d0b0b 0 3px,#3c1a18 4px 5px);animation:gira 5s linear infinite paused}
+.disco{display:block;animation-play-state:running}.disco::after{content:"★";display:block;padding-top:8%;color:var(--crema);font-size:2rem}.disco-link{position:relative;text-decoration:none}.disco-link b{position:absolute;inset:0;margin:auto;width:56px;height:56px;border-radius:50%;background:var(--crema);color:var(--vino);display:grid;place-content:center;font-size:1.4rem}@keyframes gira{to{rotate:360deg}}
+#sobre{width:100%;max-width:310px;aspect-ratio:3/2;border-radius:6px;background:linear-gradient(35deg,#7b2b2d 50%,transparent 50.3%),linear-gradient(-35deg,#541819 50%,transparent 50.3%),var(--vino);font-size:1.6rem}
+#hoja{display:none;text-align:left;width:100%;border-top:2px solid var(--cafe);padding-top:20px}
+#hoja p{margin-bottom:16px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body class="cerrado">
+<div id="barra"><i></i><span id="num" hidden></span></div>
+<main id="app"></main>
+<script>
+/* ========= EDITA AQUÍ TUS DATOS ========= */
+const DATOS={
+ mensaje:"Who would've thought that someone who showed up out of nowhere would become such a special part of my life? I certainly didn't expect it, but I'm really glad you did.\n\nSince this is our first New Year together, I wanted to put together a little something to look back on all the moments, laughs, songs and memories that made this year ours.\n\nSo, here's a little collection of us, our 2026. I hope it makes you smile as much as these moments made me happy. ❤️",
+ firma:"Junior Isaac Alvarenga",
+ fechaInicio:"2026-06-23", // "AAAA-MM-DD"
+ recuerdo:{foto:"fotos/recuerdo.jpg",titulo:"Christmas in Comayagua",texto:"Our best moment: the family trip to Comayagua for Christmas."},
+ palabra:"Do you love me?",
+ palabraTexto:"“Yes, my love, I love you so much.”\nNo matter the moment, the situation or how many times you asked, my answer was always the same.",
+ fotos:[
+  {foto:"fotos/1.jpg", texto:"Our first movie date."},
+  {foto:"fotos/2.jpg", texto:"Our first September 15th together."},
+  {foto:"fotos/3.jpg", texto:"Our first church youth camp together."},
+  {foto:"fotos/4.jpg", texto:"Our first photo together on Christmas Eve."},
+  {foto:"fotos/5.jpg", texto:"Our first long family trip."},
+  {foto:"fotos/6.jpg", texto:"Our first day out together at a water park."}
+ ],
+ especial:{titulo:"Until I Found You",artista:"Stephen Sanchez with Em Beihold",url:"https://music.youtube.com/watch?v=kPlSyYtE63M"}, // enlace de YouTube
+ carta:["To my favorite unexpected surprise,",
+  "Looking back at 2026, I never imagined someone would come into my life the way you did. What started so unexpectedly turned into so many little moments, laughs and memories that I'm genuinely happy to have shared with you.",
+  "I want to thank you for being yourself, for the happiness you bring into my days and for all those little things that make spending time with you so special. I'm really glad our paths crossed.",
+  "For 2027, I hope we get to experience new adventures, make even more memories, laugh a little louder and enjoy everything that comes our way. I don't know what the future holds, but I'm looking forward to discovering it with you."],
+ final:"Happy New Year, my love! Here's to another chapter of us.",
+};
+/* ========= COMPONENTES ========= */
+const e=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+const sec=(cls,html,antes="",estrella=true)=>`<section class="${cls}">${antes}<div class="pliego"><div class="hoja">${html}</div></div>${estrella?'<button class="estrella" aria-label="Next">★</button>':""}</section>`;
+const caja=(t,c)=>`<div class="caja r"><h3>${t}</h3><div class="mano">${c}</div></div>`;
+const img=(src,alt)=>src?`<img src="${e(src)}" alt="${e(alt)}" loading="lazy">`:'<div class="hueco">Portada</div>';
+const r=html=>`<div class="r">${html}</div>`;
+const titulo=t=>`<h2 class="r">${t}</h2>`;
+const polaroid=(foto,texto)=>r(`<figure>${foto?`<img src="${e(foto)}" alt="${e(texto)}" loading="lazy">`:'<div class="hueco">Aquí va una foto de ustedes</div>'}<figcaption>${e(texto)}</figcaption></figure>`);
+const yt=u=>/^https:\/\/([\w-]+\.)?(youtube\.com|youtu\.be)\//.test(u)?u:"";
+const D=DATOS;
+app.innerHTML=[
+ sec("hero",`<h1>happy new year</h1><div class="script" style="font-size:3rem">2027</div><p class="mano">For Dannie</p><button id="go">Let’s relive our 2026</button>`,"<canvas></canvas>",false),
+ sec("mensaje",titulo("A little message for you")+r(`<p>${e(D.mensaje)}</p>`)+r(`<p>${e(D.firma)}</p>`)),
+ sec("wrap",titulo("Our 2026 Wrapped")+r('<p class="mano">A little recap of our year</p>')+caja("BEST CORE MEMORY TOGETHER",e(D.recuerdo.titulo))+caja("WORD / PHRASE OF THE YEAR",e(D.palabra))),
+ sec("tiempo",titulo("Our Time Together")+caja("BEEN TOGETHER FOR",'<div class="cifras" id="cifras"></div>')+r('<p id="reloj"></p>')),
+ sec("memoria",titulo("Our Best Core Memory")+polaroid(D.recuerdo.foto,D.recuerdo.titulo)+r(`<p>${e(D.recuerdo.texto)}</p>`)),
+ sec("palabra",titulo("Word of the Year")+caja("OUR WORD",`<div class="script" style="font-size:3.4rem">${e(D.palabra)}</div>`)+r(`<p>${e(D.palabraTexto)}</p>`)),
+ sec("album",titulo("Highlights")+r('<p class="mano">2026 Photo Highlights</p>')+`<div class="pista">${D.fotos.map(f=>`<div>${polaroid(f.foto,f.texto)}</div>`).join("")}</div><div class="mandos"><button id="ant" aria-label="Previous photo">‹</button>${D.fotos.map(()=>"<i></i>").join("")}<button id="sig" aria-label="Next photo">›</button></div>`),
+ sec("cancion",titulo("A song for you")+r(`<div class="marco"><a class="disco-link" aria-label="Listen on YouTube" href="${e(D.especial.url)}" target="_blank" rel="noopener"><span class="disco"></span><b>▶</b></a></div>`)+r(`<p><strong>${e(D.especial.titulo)}</strong>\n${e(D.especial.artista)}</p>`)+r(yt(D.especial.url)?`<a class="btn" href="${e(D.especial.url)}" target="_blank" rel="noopener">Listen on YouTube</a>`:'<p>[Falta el enlace de YouTube]</p>')),
+ sec("carta",titulo("A letter for you")+'<button id="sobre">Tap to open ★</button>'+`<div id="hoja">${D.carta.concat(D.final,"With love,\n\n"+D.firma).map(t=>`<p class="r">${e(t)}</p>`).join("")}</div>`,"",false)
+].join("");
+/* ========= INTERACCIONES ========= */
+const ver=new IntersectionObserver(x=>x.forEach(a=>a.isIntersecting&&a.target.classList.add("v")),{threshold:.1});
+document.querySelectorAll(".r:not(#hoja .r)").forEach(n=>ver.observe(n));
+const quieto=matchMedia("(prefers-reduced-motion:reduce)").matches;
+go.onclick=()=>{document.body.classList.remove("cerrado");num.hidden=false;progreso();document.querySelector(".mensaje").scrollIntoView({behavior:quieto?"auto":"smooth"})};
+sobre.onclick=()=>{sobre.remove();hoja.style.display="block";hoja.querySelectorAll("p").forEach((p,i)=>setTimeout(()=>p.classList.add("v"),quieto?0:200+i*900))};
+function progreso(){const s=[...document.querySelectorAll("section")].slice(1);const i=s.filter(x=>x.getBoundingClientRect().top<innerHeight/2).length;
+ document.querySelector("#barra i").style.transform=`scaleX(${scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)})`;num.textContent=`${Math.max(1,i+1)} of 9`}
+addEventListener("scroll",()=>{if(!num.hidden)progreso()},{passive:true});
+function tiempo(){
+ const [a,m,d]=D.fechaInicio.split("-").map(Number),ini=new Date(a,m-1,d),hoy=new Date();
+ if(!D.fechaInicio||isNaN(ini)||ini>hoy){cifras.innerHTML='<div><b>?</b></div>';reloj.textContent="[Falta la fecha en que empezó su historia]";return}
+ const mas=n=>new Date(a,m-1+n,Math.min(d,new Date(a,m+n,0).getDate()));
+ let meses=(hoy.getFullYear()-a)*12+hoy.getMonth()-m+1;if(mas(meses)>hoy)meses--;
+ const dias=Math.floor((hoy-mas(meses))/864e5);
+ cifras.innerHTML=[[Math.floor(meses/12),"years"],[meses%12,"months"],[dias,"days"]].map(([n,t])=>`<div><b>${n}</b>${t}</div>`).join("");
+ reloj.textContent=`${Math.floor((hoy-ini)/1000).toLocaleString("en-US")} seconds with you, and still counting.`}
+/* borde rasgado */
+const borde=[],N=16,M=28,j=i=>i%2?"0px":`${9+(i*7)%6}px`;
+for(let i=0;i<N;i++)borde.push(`${i/N*100}% ${j(i)}`);
+for(let i=0;i<M;i++)borde.push(`calc(100% - ${j(i)}) ${i/M*100}%`);
+for(let i=N;i>0;i--)borde.push(`${i/N*100}% calc(100% - ${j(i)})`);
+for(let i=M;i>0;i--)borde.push(`${j(i)} ${i/M*100}%`);
+document.querySelectorAll(".hoja").forEach(n=>n.style.clipPath=`polygon(${borde})`);
+document.querySelectorAll(".estrella").forEach(b=>b.onclick=()=>b.parentElement.nextElementSibling.scrollIntoView({behavior:quieto?"auto":"smooth"}));
+/* álbum */
+const pista=document.querySelector(".pista"),puntos=document.querySelectorAll(".mandos i"),actual=()=>Math.round(pista.scrollLeft/(pista.clientWidth||1));
+const marcar=()=>puntos.forEach((p,i)=>p.classList.toggle("on",i===actual()));
+const ir=d=>{const n=puntos.length;pista.scrollTo({left:(actual()+d+n)%n*pista.clientWidth,behavior:quieto?"auto":"smooth"})};
+ant.onclick=()=>ir(-1);sig.onclick=()=>ir(1);pista.onscroll=marcar;marcar();
+tiempo();setInterval(tiempo,1000);
+/* fuegos artificiales */
+const c=document.querySelector("canvas"),g=c.getContext("2d");let P=[],t=0,visible=true;
+new IntersectionObserver(x=>visible=x[0].isIntersecting).observe(c);
+function fuegos(){requestAnimationFrame(fuegos);if(!visible)return;
+ if(c.width!==c.clientWidth||c.height!==c.clientHeight){c.width=c.clientWidth;c.height=c.clientHeight}
+ g.clearRect(0,0,c.width,c.height);
+ if(t++%45==0){const x=Math.random()*c.width,y=Math.random()*c.height*.6,col=["#ffe0c8","#f4cdb5","#e8a87c","#fff3e6"][t%4];
+  for(let i=0;i<44;i++){const an=i/44*6.283,v=1+Math.random()*2.4;P.push({x,y,vx:Math.cos(an)*v,vy:Math.sin(an)*v,l:80,col})}}
+ P=P.filter(p=>p.l-->0);
+ for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.vx*=.98;p.vy*=.98;g.globalAlpha=p.l/80;g.fillStyle=p.col;g.fillRect(p.x,p.y,2.5,2.5)}}
+if(!quieto)fuegos();
+</script></body></html>
