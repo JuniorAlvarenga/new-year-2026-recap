@@ -86,10 +86,10 @@ const D=DATOS;
 app.innerHTML=[
  sec("hero",`<h1>happy new year</h1><div class="script" style="font-size:3rem">2027</div><p class="mano">For Dannie</p><button id="go">Let’s relive our 2026</button>`,"<canvas></canvas>",false),
  sec("mensaje",titulo("A little message for you")+r(`<p>${e(D.mensaje)}</p>`)+r(`<p>${e(D.firma)}</p>`)),
- sec("wrap",titulo("Our 2026 Wrapped")+r('<p class="mano">A little recap of our year</p>')+caja("BEST CORE MEMORY TOGETHER",e(D.recuerdo.titulo))+caja("WORD / PHRASE OF THE YEAR",e(D.palabra))),
+ sec("wrap",titulo("Our 2026 Wrapped")+r('<p class="mano">A little recap of our year</p>')+caja("BEST CORE MEMORY TOGETHER",e(D.recuerdo.titulo))+caja("PHRASE OF THE YEAR",e(D.palabra))),
  sec("tiempo",titulo("Our Time Together")+caja("BEEN TOGETHER FOR",'<div class="cifras" id="cifras"></div>')+r('<p id="reloj"></p>')),
  sec("memoria",titulo("Our Best Core Memory")+polaroid(D.recuerdo.foto,D.recuerdo.titulo)+r(`<p>${e(D.recuerdo.texto)}</p>`)),
- sec("palabra",titulo("Word of the Year")+caja("OUR WORD",`<div class="script" style="font-size:3.4rem">${e(D.palabra)}</div>`)+r(`<p>${e(D.palabraTexto)}</p>`)),
+ sec("palabra",titulo("Phrase of the Year")+caja("OUR PHRASE",`<div class="script" style="font-size:3.4rem">${e(D.palabra)}</div>`)+r(`<p>${e(D.palabraTexto)}</p>`)),
  sec("album",titulo("Highlights")+r('<p class="mano">2026 Photo Highlights</p>')+`<div class="pista">${D.fotos.map(f=>`<div>${polaroid(f.foto,f.texto)}</div>`).join("")}</div><div class="mandos"><button id="ant" aria-label="Previous photo">‹</button>${D.fotos.map(()=>"<i></i>").join("")}<button id="sig" aria-label="Next photo">›</button></div>`),
  sec("cancion",titulo("A song for you")+r(`<div class="marco"><a class="disco-link" aria-label="Listen on YouTube" href="${e(D.especial.url)}" target="_blank" rel="noopener"><span class="disco"></span><b>▶</b></a></div>`)+r(`<p><strong>${e(D.especial.titulo)}</strong>\n${e(D.especial.artista)}</p>`)+r(yt(D.especial.url)?`<a class="btn" href="${e(D.especial.url)}" target="_blank" rel="noopener">Listen on YouTube</a>`:'<p>[Falta el enlace de YouTube]</p>')),
  sec("carta",titulo("A letter for you")+'<button id="sobre">Tap to open ★</button>'+`<div id="hoja">${D.carta.concat(D.final,"With love,\n\n"+D.firma).map(t=>`<p class="r">${e(t)}</p>`).join("")}</div>`,"",false)
